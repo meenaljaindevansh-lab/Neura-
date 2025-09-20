@@ -1,0 +1,8 @@
+{
+  "name": "Neura",
+  "description": "An AI-powered coding assistant for new programmers, offering code suggestions, debugging help, and concept explanations to accelerate learning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
